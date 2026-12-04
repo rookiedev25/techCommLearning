@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechComm Learning</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      </span>
+      <span>TechComm <strong>Learning</strong></span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#/" aria-label="Modules">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Modules</span>
+      </a>
+      <a href="#/help" aria-label="Help and glossary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <span>Help</span>
+      </a>
+      <div class="font-controls" role="group" aria-label="Text size">
+        <button class="font-btn" id="font-smaller" aria-label="Decrease text size">A−</button>
+        <button class="font-btn" id="font-larger" aria-label="Increase text size">A+</button>
+      </div>
+      <button class="font-btn icon-btn" id="theme-toggle" aria-label="Switch to dark mode"></button>
+      <button id="reset-progress" class="link-btn" title="Clear saved progress" aria-label="Reset progress">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+        <span>Reset</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <p>TechComm Learning · Works offline</p>
+  </footer>
+
+  <!-- Engine: registry must load before content; app.js loads last. -->
+  <script src="js/registry.js"></script>
+  <!-- Course content: one file per module, in course order. -->
+  <script src="js/content/00-setup.js"></script>
+  <script src="js/content/01-vscode-ui.js"></script>
+  <script src="js/content/02-foundations.js"></script>
+  <script src="js/content/03-git-basics.js"></script>
+  <script src="js/content/04-git-commands.js"></script>
+  <script src="js/content/05-tw-workflow.js"></script>
+  <script src="js/content/06-merge-to-product.js"></script>
+  <script src="js/content/help.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
